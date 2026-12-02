@@ -3,10 +3,12 @@
 
 ### INFRAESTRUCTURA 
 
-    !["Logo Github"](./github.png)
+!["Logo Github"](github.png)
 
-    !["Logo Node.js"](./node.png)
+!["Logo Node.js"](node.png)
 
-    !["Logo pnpm"](./pnpm.png)
+!["Logo pnpm"](pnpm.png)
 
 ### FRONTEND
+
+### BACKEND
