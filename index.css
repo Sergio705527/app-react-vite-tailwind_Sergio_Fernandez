@@ -1,15 +1,16 @@
+@import "tailwindcss";
 @theme{
---color-text-50: hsl(13, 54%, 95%);
---color-text-100: hsl(9, 53%, 90%);
---color-text-200: hsl(11, 55%, 80%);
---color-text-300: hsl(10, 54%, 70%);
---color-text-400: hsl(10, 54%, 60%);
---color-text-500: hsl(10, 54%, 50%);
---color-text-600: hsl(10, 54%, 40%);
---color-text-700: hsl(10, 54%, 30%);
---color-text-800: hsl(11, 55%, 20%);
---color-text-900: hsl(9, 53%, 10%);
---color-text-950: hsl(9, 54%, 5%);
+--color-body-50: hsl(13, 54%, 95%);
+--color-body-100: hsl(9, 53%, 90%);
+--color-body-200: hsl(11, 55%, 80%);
+--color-body-300: hsl(10, 54%, 70%);
+--color-body-400: hsl(10, 54%, 60%);
+--color-body-500: hsl(10, 54%, 50%);
+--color-body-600: hsl(10, 54%, 40%);
+--color-body-700: hsl(10, 54%, 30%);
+--color-body-800: hsl(11, 55%, 20%);
+--color-body-900: hsl(9, 53%, 10%);
+--color-body-950: hsl(9, 54%, 5%);
 
 --color-background-50: hsl(30, 15%, 95%);
 --color-background-100: hsl(17, 14%, 90%);
@@ -59,4 +60,41 @@
 --color-accent-900: hsl(33, 61%, 10%);
 --color-accent-950: hsl(34, 62%, 5%);
 
+/*TIPOGRAFÍA*/
+--font-heading: 'Irish Grover', iu-sans-serif, sans-serif, system-ui;
+--font-body: 'Margarine', sans-serif, system-ui;
+
+/*BORDER RADIUS*/
+--radius-moral: 0.8rem;
+--radius-card: 0.6rem;
+
+/*ESPACIADO*/
+--spacing-card: 1.5rem;
+
+/*SOMBREADO*/
+--shadow-card: 0 10px 25px -5px rgb(15 23 42 / 0.008);
+
+/*ANIMACIÓN PERSONALIZADA PULSO MÁS VIVO QUE EL GENÉRICO*/
+--animate-pulse-vivid: vivid-pulse 1.5s ease-in-out infinite;
+@keyframes vivid-pulse{
+    0%, 100% {opacity: 1; transform: scale(1.1);}
+    50% {opacity: 0.5; transform: scale(1);}
+}
+
+}/*CIERRE theme*/
+
+@font-face {
+    font-family: 'Irish Grover';
+    font-style: normal;
+    font-weight: 400, 700;
+    font-display: swap;
+    src: url('./fonts/IrishGrover-Regular.ttf') format('ttf');
+}
+
+@font-face {
+    font-family: 'Margarine';
+    font-style: normal;
+    font-weight: 400, 700;
+    font-display: swap;
+    src: url('./fonts/Margarine-Regular.ttf') format('ttf');
 }
