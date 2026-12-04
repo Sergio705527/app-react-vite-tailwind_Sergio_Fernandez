@@ -6,5 +6,5 @@ if ($args.Length -eq 0) {
     git add .
     git commit -m $args[0]
     git push
-    Write-Host "Cambios subidos al repositorio Github." -BackgroundColor Green
+    Write-Host "Cambios subidos al repositorio Github de los estilos y tipos de letras." -BackgroundColor Green
 }
