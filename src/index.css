@@ -1,4 +1,5 @@
 @import "tailwindcss";
+
 @theme{
 --color-body-50: hsl(13, 54%, 95%);
 --color-body-100: hsl(9, 53%, 90%);
@@ -59,6 +60,45 @@
 --color-accent-800: hsl(33, 63%, 20%);
 --color-accent-900: hsl(33, 61%, 10%);
 --color-accent-950: hsl(34, 62%, 5%);
+
+/*Success, warning, error */
+
+--color-success-50: hsl(125, 85%, 95%);
+--color-success-100: hsl(124, 88%, 90%);
+--color-success-200: hsl(124, 88%, 80%);
+--color-success-300: hsl(124, 88%, 70%);
+--color-success-400: hsl(124, 88%, 60%);
+--color-success-500: hsl(124, 88%, 50%);
+--color-success-600: hsl(124, 88%, 40%);
+--color-success-700: hsl(124, 88%, 30%);
+--color-success-800: hsl(124, 88%, 20%);
+--color-success-900: hsl(124, 88%, 10%);
+--color-success-950: hsl(123, 85%, 5%);
+
+--color-warning-50: hsl(53, 100%, 95%);
+--color-warning-100: hsl(52, 100%, 90%);
+--color-warning-200: hsl(52, 100%, 80%);
+--color-warning-300: hsl(52, 100%, 70%);
+--color-warning-400: hsl(52, 100%, 60%);
+--color-warning-500: hsl(52, 100%, 50%);
+--color-warning-600: hsl(52, 100%, 40%);
+--color-warning-700: hsl(52, 100%, 30%);
+--color-warning-800: hsl(52, 100%, 20%);
+--color-warning-900: hsl(52, 100%, 10%);
+--color-warning-950: hsl(51, 100%, 5%);
+
+--color-error-50: hsl(0, 84%, 95%);
+--color-error-100: hsl(3, 84%, 90%);
+--color-error-200: hsl(1, 82%, 80%);
+--color-error-300: hsl(2, 83%, 70%);
+--color-error-400: hsl(2, 83%, 60%);
+--color-error-500: hsl(2, 83%, 50%);
+--color-error-600: hsl(2, 83%, 40%);
+--color-error-700: hsl(2, 83%, 30%);
+--color-error-800: hsl(1, 82%, 20%);
+--color-error-900: hsl(3, 84%, 10%);
+--color-error-950: hsl(3, 84%, 5%);
+
 
 /*TIPOGRAFÍA*/
 --font-heading: 'Irish Grover', iu-sans-serif, sans-serif, system-ui;

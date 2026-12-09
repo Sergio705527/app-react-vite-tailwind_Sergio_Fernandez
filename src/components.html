@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Componentes Tailwindcss</title>
+    <style type="text/tailwindcss">
+        @theme{
+--color-body-50: hsl(13, 54%, 95%);
+--color-body-100: hsl(9, 53%, 90%);
+--color-body-200: hsl(11, 55%, 80%);
+--color-body-300: hsl(10, 54%, 70%);
+--color-body-400: hsl(10, 54%, 60%);
+--color-body-500: hsl(10, 54%, 50%);
+--color-body-600: hsl(10, 54%, 40%);
+--color-body-700: hsl(10, 54%, 30%);
+--color-body-800: hsl(11, 55%, 20%);
+--color-body-900: hsl(9, 53%, 10%);
+--color-body-950: hsl(9, 54%, 5%);
+
+--color-background-50: hsl(30, 15%, 95%);
+--color-background-100: hsl(17, 14%, 90%);
+--color-background-200: hsl(21, 14%, 80%);
+--color-background-300: hsl(20, 14%, 70%);
+--color-background-400: hsl(19, 14%, 60%);
+--color-background-500: hsl(21, 14%, 50%);
+--color-background-600: hsl(19, 14%, 40%);
+--color-background-700: hsl(20, 14%, 30%);
+--color-background-800: hsl(21, 14%, 20%);
+--color-background-900: hsl(17, 14%, 10%);
+--color-background-950: hsl(15, 15%, 5%);
+
+--color-primary-50: hsl(14, 68%, 95%);
+--color-primary-100: hsl(17, 69%, 90%);
+--color-primary-200: hsl(17, 69%, 80%);
+--color-primary-300: hsl(17, 69%, 70%);
+--color-primary-400: hsl(17, 68%, 60%);
+--color-primary-500: hsl(17, 68%, 50%);
+--color-primary-600: hsl(17, 68%, 40%);
+--color-primary-700: hsl(17, 69%, 30%);
+--color-primary-800: hsl(17, 69%, 20%);
+--color-primary-900: hsl(17, 69%, 10%);
+--color-primary-950: hsl(18, 68%, 5%);
+
+--color-secondary-50: hsl(30, 69%, 95%);
+--color-secondary-100: hsl(28, 73%, 90%);
+--color-secondary-200: hsl(28, 73%, 80%);
+--color-secondary-300: hsl(28, 73%, 70%);
+--color-secondary-400: hsl(28, 72%, 60%);
+--color-secondary-500: hsl(28, 72%, 50%);
+--color-secondary-600: hsl(28, 72%, 40%);
+--color-secondary-700: hsl(28, 73%, 30%);
+--color-secondary-800: hsl(28, 73%, 20%);
+--color-secondary-900: hsl(28, 73%, 10%);
+--color-secondary-950: hsl(27, 69%, 5%);
+
+--color-accent-50: hsl(34, 62%, 95%);
+--color-accent-100: hsl(33, 61%, 90%);
+--color-accent-200: hsl(33, 63%, 80%);
+--color-accent-300: hsl(33, 62%, 70%);
+--color-accent-400: hsl(33, 62%, 60%);
+--color-accent-500: hsl(33, 62%, 50%);
+--color-accent-600: hsl(33, 62%, 40%);
+--color-accent-700: hsl(33, 62%, 30%);
+--color-accent-800: hsl(33, 63%, 20%);
+--color-accent-900: hsl(33, 61%, 10%);
+--color-accent-950: hsl(34, 62%, 5%);
+
+/*Success, warning, error */
+
+--color-success-50: hsl(125, 85%, 95%);
+--color-success-100: hsl(124, 88%, 90%);
+--color-success-200: hsl(124, 88%, 80%);
+--color-success-300: hsl(124, 88%, 70%);
+--color-success-400: hsl(124, 88%, 60%);
+--color-success-500: hsl(124, 88%, 50%);
+--color-success-600: hsl(124, 88%, 40%);
+--color-success-700: hsl(124, 88%, 30%);
+--color-success-800: hsl(124, 88%, 20%);
+--color-success-900: hsl(124, 88%, 10%);
+--color-success-950: hsl(123, 85%, 5%);
+
+--color-warning-50: hsl(53, 100%, 95%);
+--color-warning-100: hsl(52, 100%, 90%);
+--color-warning-200: hsl(52, 100%, 80%);
+--color-warning-300: hsl(52, 100%, 70%);
+--color-warning-400: hsl(52, 100%, 60%);
+--color-warning-500: hsl(52, 100%, 50%);
+--color-warning-600: hsl(52, 100%, 40%);
+--color-warning-700: hsl(52, 100%, 30%);
+--color-warning-800: hsl(52, 100%, 20%);
+--color-warning-900: hsl(52, 100%, 10%);
+--color-warning-950: hsl(51, 100%, 5%);
+
+--color-error-50: hsl(0, 84%, 95%);
+--color-error-100: hsl(3, 84%, 90%);
+--color-error-200: hsl(1, 82%, 80%);
+--color-error-300: hsl(2, 83%, 70%);
+--color-error-400: hsl(2, 83%, 60%);
+--color-error-500: hsl(2, 83%, 50%);
+--color-error-600: hsl(2, 83%, 40%);
+--color-error-700: hsl(2, 83%, 30%);
+--color-error-800: hsl(1, 82%, 20%);
+--color-error-900: hsl(3, 84%, 10%);
+--color-error-950: hsl(3, 84%, 5%);
+
+
+/*TIPOGRAFÍA*/
+--font-heading: 'Irish Grover', iu-sans-serif, sans-serif, system-ui;
+--font-body: 'Margarine', sans-serif, system-ui;
+
+/*BORDER RADIUS*/
+--radius-moral: 0.8rem;
+--radius-card: 0.6rem;
+
+/*ESPACIADO*/
+--spacing-card: 1.5rem;
+
+/*SOMBREADO*/
+--shadow-card: 0 10px 25px -5px rgb(15 23 42 / 0.008);
+
+/*ANIMACIÓN PERSONALIZADA PULSO MÁS VIVO QUE EL GENÉRICO*/
+--animate-pulse-vivid: vivid-pulse 1.5s ease-in-out infinite;
+@keyframes vivid-pulse{
+    0%, 100% {opacity: 1; transform: scale(1.1);}
+    50% {opacity: 0.5; transform: scale(1);}
+}
+
+}/*CIERRE theme*/
+
+@font-face {
+    font-family: 'Irish Grover';
+    font-style: normal;
+    font-weight: 400, 700;
+    font-display: swap;
+    src: url('./fonts/IrishGrover-Regular.ttf') format('ttf');
+}
+
+@font-face {
+    font-family: 'Margarine';
+    font-style: normal;
+    font-weight: 400, 700;
+    font-display: swap;
+    src: url('./fonts/Margarine-Regular.ttf') format('ttf');
+}
+    </style>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="m-8">
+    <h1 class="font-heading font-bold">Botones</h1>
+    <button type="button" class="text-fg-brand bg-body-400 border border-brand hover:bg-brand hover:text-body focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Primary</button>
+    <button type="button" class="text-body bg-background-500 border border-default hover:bg-neutral-secondary-soft hover:text-heading focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Secondary</button>
+    <button type="button" class="text-success bg-success-500 border border-success hover:bg-success hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Success</button>
+    <button type="button" class="text-danger bg-error-500 border border-danger hover:bg-danger hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Danger</button>
+    <button type="button" class="text-warning bg-warning-500 border border-warning hover:bg-warning hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+
+    </section>
+
+
+    <section class="m-8">
+    <h1 class="font-heading font-bold">Notificaciones</h1>
+    
+    <div id="toast-success" class="flex items-center w-full max-w-sm p-4 text-body bg-success-400 rounded-base shadow-xs border border-default" role="alert">
+    <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 text-fg-success bg-success-soft rounded">
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/></svg>
+        <span class="sr-only">Check icon</span>
+    </div>
+    <div class="ms-3 text-sm font-normal">Item moved successfully.</div>
+    <button type="button" class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none" data-dismiss-target="#toast-success" aria-label="Close">
+        <span class="sr-only">Close</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+    </div>
+
+
+    <div id="toast-danger" class="flex items-center w-full max-w-sm p-4 text-body bg-error-400 rounded-base shadow-xs border border-default" role="alert">
+    <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 text-fg-error bg-error-soft rounded">
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+        <span class="sr-only">Error icon</span>
+    </div>
+    <div class="ms-3 text-sm font-normal">Item has been deleted.</div>
+    <button type="button" class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none" data-dismiss-target="#toast-danger" aria-label="Close">
+        <span class="sr-only">Close</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+    </div>
+
+
+    <div id="toast-warning" class="flex items-center w-full max-w-sm p-4 text-body bg-warning-400 rounded-base shadow-xs border border-default" role="alert">
+    <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 text-fg-warning bg-warning-soft rounded">
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 13V8m0 8h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+        <span class="sr-only">Warning icon</span>
+    </div>
+    <div class="ms-3 text-sm font-normal">Improve password difficulty.</div>
+    <button type="button" class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none" data-dismiss-target="#toast-warning" aria-label="Close">
+        <span class="sr-only">Close</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+    </div>
+
+
+    <div id="toast-success" class="flex items-center w-full max-w-sm p-4 text-body bg-secondary-400 rounded-base shadow-xs border border-default" role="alert">
+    <div class="inline-flex items-center justify-center shrink-0 w-7 h-7 text-fg-success bg-success-soft rounded">
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5"/></svg>
+        <span class="sr-only">Check icon</span>
+    </div>
+    <div class="ms-3 text-sm font-normal">Pedir mas información.</div>
+    <button type="button" class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none" data-dismiss-target="#toast-success" aria-label="Close">
+        <span class="sr-only">Close</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+    </div>
+    
+    </section>
+
+</body>
+</html>
+ 
