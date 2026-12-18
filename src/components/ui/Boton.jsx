@@ -19,14 +19,14 @@ const tamanios = {
 
 
 
-function MiBoton({ children = "Mi Boton JSX", variant = "primary", size= "xl"}) {
+function Boton({ children = "Boton JSX", variant = "primary", size= "xl", onClick }) {
     return (
 
-        <button type="button" className={`text-fg-brand bg-body-400 border border-brand hover:bg-brand hover:text-body focus:ring-4 
+        <button type="button" onClick={onClick} className={`text-fg-brand bg-body-400 border border-brand hover:bg-brand hover:text-body focus:ring-4 
         focus:ring-brand-subtle font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none ${variantes[variant]} ${tamanios[size]}`}>
             {children}
         </button>
     );
 }
 
-export default MiBoton
+export default Boton
